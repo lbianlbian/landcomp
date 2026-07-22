@@ -85,9 +85,10 @@
 
         <script>
             // Set your API URL here
-            const API_URL = "https://script.google.com/macros/s/AKfycbwUhtQZsgYcb3HXboz0LeSMc1MSdExJ-zvQNlSUEFucUElvr5zBc9Kv3dK2gKYkbL3ktw/exec";
+            const API_URL = "https://script.google.com/macros/s/AKfycbwBWKUyAtwvO-R5JMzn31HjSMign8cUtrliiEsdnBOcFyP0n_1Ja29XKy_8rkj1OhFnOw/exec";
             
             function submitForm() {
+                displayResult("loading...");  // not a link but quick hack
                 
                 const address = document.getElementById("address").value;
                 const city = document.getElementById("city").value;
